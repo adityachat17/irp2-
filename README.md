@@ -46,10 +46,10 @@ Compare each program's output with the corresponding `tests/p*_expected.txt` fil
 
 ## Problem descriptions
 
-1. **Reverse word order:** Read a line and print its words in reverse order. Example: `I love coding.` becomes `coding love I`.
+1. **Reverse word order:** Read a line and print its words in reverse order. Example: `I love coding` becomes `coding love I`.
 2. **Binary search:** Read `n`, a sorted list of `n` integers, and a target. Do not use built-in search. Print the target's zero-based index, or `-1` when absent.
 3. **Digit sum:** Read a non-negative integer and calculate the sum of its digits using recursion only.
-4. **Pair count:** Read `n` and `k), then `n` integers. Count index pairs `(i, j)` for which `i < j` and `arr[i] + arr[j] == k`.
+4. **Pair count:** Read `n` and `k`, then `n` integers. Count index pairs `(i, j)` for which `i < j` and `arr[i] + arr[j] == k`.
 
 ## Git workflow
 
